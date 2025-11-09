@@ -1,0 +1,29 @@
+# Node modules
+node_modules
+npm-debug.log
+yarn-error.log
+.pnpm-debug.log
+
+# Logs
+logs
+*.log
+
+# Environment files
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Nest build output
+dist
+coverage
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editor files
+.vscode
+.idea
+*.sublime-proj*
